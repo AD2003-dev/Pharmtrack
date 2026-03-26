@@ -1,0 +1,14 @@
+{
+  "pharmacies": [
+    {
+      "id": 1774523778,
+      "name": "AD2003",
+      "addr": "",
+      "phone": "",
+      "open": "9am \u2013 9pm",
+      "lat": 26.3469,
+      "lng": 92.6847
+    }
+  ],
+  "medicines": []
+}
